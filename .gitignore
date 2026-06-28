@@ -1,0 +1,12 @@
+# Compiled files
+*.exe
+*.o
+*.obj
+main
+main.exe
+
+# VS Code settings
+.vscode/
+
+# Runtime data file
+students.txt
